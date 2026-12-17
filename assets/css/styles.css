@@ -28,7 +28,7 @@
   --step-1: 1.25rem;
   --step-2: clamp(1.6rem, 1.3rem + 1vw, 2rem);
   --step-3: clamp(2.4rem, 1.7rem + 2.6vw, 3.5rem);
-  --step-4: clamp(3rem, 1.8rem + 4.6vw, 5.5rem);
+  --step-4: clamp(2.6rem, 1.7rem + 3vw, 4.25rem);
 
   --wrap: 1200px;
   --space: clamp(5rem, 11vw, 9rem);
@@ -117,12 +117,14 @@ a:hover { color: var(--ink); }
 
 /* Hero */
 .hero { background: var(--ink); color: var(--cream-on-dark); padding-top: calc(84px + clamp(3rem, 8vw, 7rem)); }
-.hero-inner { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
-.hero h1 { color: var(--cream-on-dark); max-width: 14ch; }
-.hero-kicker { font-size: var(--step--1); color: var(--gold); margin-bottom: 1.5rem; letter-spacing: .02em; }
-.lede { font-size: var(--step-1); line-height: 1.65; color: var(--muted-on-dark); max-width: 36ch; }
-.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; margin-top: 2.5rem; }
-.hero-mark { position: relative; display: grid; place-items: center; aspect-ratio: 1; max-width: 460px; width: 100%; justify-self: center; }
+.hero-inner { display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+.hero h1 { color: var(--cream-on-dark); line-height: 1.04; margin-bottom: .35em; font-size: clamp(2.6rem, 1rem + 3.6vw, 4.25rem); }
+/* Headline on exactly two lines on tablets and computers */
+@media (min-width: 821px) { .hero h1 .h1-line { display: block; white-space: nowrap; } }
+.hero-kicker { font-size: var(--step--1); color: var(--gold); margin-bottom: .9rem; letter-spacing: .02em; }
+.lede { font-size: var(--step-1); line-height: 1.55; color: var(--muted-on-dark); max-width: 42ch; margin: 0; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; margin-top: 2rem; }
+.hero-mark { position: relative; display: grid; place-items: center; aspect-ratio: 1; max-width: 380px; width: 100%; justify-self: center; }
 .hero-mark .ring { position: absolute; inset: 0; border: 1px solid rgba(244,179,34,.55); border-radius: 50%; }
 .hero-mark .ring::after { content: ""; position: absolute; inset: 7%; border: 1px solid rgba(239,233,223,.12); border-radius: 50%; }
 .hero-mark img { width: 66%; position: relative; }
@@ -230,3 +232,7 @@ section { padding-block: var(--space); }
 .page h1 { font-size: var(--step-3); }
 .page h2 { font-size: var(--step-2); margin-top: 2.25rem; }
 .page p { color: var(--muted); }
+
+/* Even line lengths: no lone last words */
+h1, h2, .statement { text-wrap: balance; }
+p { text-wrap: pretty; }
