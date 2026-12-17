@@ -14,6 +14,7 @@ No build step, no plugins: just upload these files.
 | `assets/js/main.js` | Mobile menu and the year in the footer |
 | `assets/img/` | Logo files, favicons and the social sharing image |
 | `.nojekyll` | Tells GitHub to serve the files exactly as they are (keep it) |
+| `CNAME` | Connects the site to **legacycaresinc.com**. Keep it, and don't edit it |
 
 ## Before you publish: fill in the highlighted items
 
@@ -21,6 +22,7 @@ Anything still to confirm shows on the page with a **yellow highlight**, and in 
 `TO CONFIRM`. Search the files for `TO CONFIRM` to find each one:
 
 1. **Email address**: `index.html` (Contact section, both the link `mailto:...` and the text) and `privacy.html`.
+   It currently suggests info@legacycaresinc.com. Keep it only if that mailbox exists.
 2. **Phone number**: `index.html`, Contact section. Or delete the Phone block if you'd rather not list one.
 3. **Donation link**: `index.html`, the two `Donate` buttons in the header and hero (`href="#donate"`, keep or change)
    and the `Donate online` button (`href="#"`, replace with the real link from your donation provider).
@@ -38,7 +40,19 @@ Anything still to confirm shows on the page with a **yellow highlight**, and in 
 Also confirm the Articles of Incorporation have been **filed and approved** by the Georgia Secretary of State
 before the site goes live (the copy we used is marked "Draft for attorney review").
 
-## How to put the site on GitHub Pages (no coding needed)
+## Updating the site that's already on GitHub (premium redesign, December 2026)
+
+These files replace the first version. In the `legacy-cares` repository:
+
+1. Click **Add file → Upload files**.
+2. Drag in **everything** inside the unzipped folder, including the `assets` folder. Files with the same name
+   are replaced automatically.
+3. Click **Commit changes**. The new design is live in a minute or two.
+
+If you already filled in any yellow items on GitHub (email, phone, donation link), they'll be overwritten:
+fill them in again, or send them to Claude to put into the files before you upload.
+
+## How to put the site on GitHub Pages for the first time (no coding needed)
 
 1. **Create a free GitHub account** at github.com (use an email the organization controls).
 2. **Create a repository**: click **+** (top right) → **New repository**.
@@ -58,32 +72,33 @@ before the site goes live (the copy we used is marked "Draft for attorney review
    **/ (root)** folder, then click **Save**.
 5. **Wait 1–2 minutes** and refresh the Pages settings. The address of the live site appears at the top, e.g.
    `https://yourusername.github.io/legacy-cares/`.
-6. **If your address ends in `/legacy-cares/`** (a project site), open `404.html` and change
-   `href="/"` to `href="/legacy-cares/"` so the "Go to the home page" button works.
+6. The site uses the custom domain **legacycaresinc.com** (set in **Settings → Pages → Custom domain**, and in
+   the `CNAME` file), so the 404 page's links already point to the right place.
 
 ### Making changes later
 
 Open the file on GitHub, click the pencil icon, edit, then **Commit changes**. The site updates in a minute or two.
 
-### Using your own domain (optional, e.g. legacycares.org)
+### Using your own domain (already set up: legacycaresinc.com)
 
 1. Buy the domain from a registrar (Namecheap, Cloudflare, GoDaddy, Google Workspace partners, etc.).
 2. In the repository go to **Settings → Pages → Custom domain**, type the domain and click **Save**.
 3. Add the DNS records GitHub shows you at your registrar (GitHub's guide: "Managing a custom domain for your
    GitHub Pages site").
 4. When it's verified, tick **Enforce HTTPS**.
-5. Then edit `index.html` and change `content="assets/img/social-share.png"` to the full address, e.g.
-   `content="https://legacycares.org/assets/img/social-share.png"`, so link previews on Facebook and
-   text messages show the logo.
+5. Link previews already point to `https://legacycaresinc.com/assets/img/social-share.png`, so shared links
+   show the logo.
 
 ## Brand reference
 
 | Color | Hex |
 |---|---|
+| Deep Brown (hero, footer) | `#2F2A21` |
 | Hands Brown (text) | `#504736` |
-| Ribbon Olive | `#82964E` (band behind white text: `#64773A`) |
+| Ribbon Olive | `#82964E` (ribbon band: `#5C6E33`; How we work: `#3E4A22`) |
 | Book Green | `#749B34` (links: `#4A6420`) |
 | Heart Gold (Donate buttons only) | `#F4B322` |
 | Linen (backgrounds) | `#EEEAE7` |
 
-Font: **Andika** (free, Google Fonts), a typeface designed for new readers.
+Fonts (free, Google Fonts): **Cormorant Garamond** for headings, echoing the serif L.E.G.A.C.Y. wordmark, and
+**Figtree** for body text.

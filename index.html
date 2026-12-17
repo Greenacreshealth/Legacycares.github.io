@@ -5,25 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>L.E.G.A.C.Y. Cares Inc. | Education and care for students, families and orphanages</title>
   <meta name="description" content="L.E.G.A.C.Y. Cares Inc. is a Georgia nonprofit providing scholarships, mentorship, family support and help for orphanages and schools, at home and abroad.">
+  <link rel="canonical" href="https://legacycaresinc.com/">
   <meta property="og:title" content="L.E.G.A.C.Y. Cares Inc.">
   <meta property="og:description" content="Scholarships, mentorship, family support and care for orphanages, at home and abroad.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/social-share.png">
+  <meta property="og:url" content="https://legacycaresinc.com/">
+  <meta property="og:image" content="https://legacycaresinc.com/assets/img/social-share.png">
+  <meta name="theme-color" content="#2F2A21">
   <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="L.E.G.A.C.Y. Cares home">
-        <img src="assets/img/icon.svg" alt="" width="52" height="43">
+        <img class="brand-light" src="assets/img/icon-white.svg" alt="" width="46" height="38">
+        <img class="brand-dark" src="assets/img/icon.svg" alt="" width="46" height="38">
         <span>L.E.G.A.C.Y. Cares</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -34,12 +38,11 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#programs">What we do</a></li>
+          <li><a href="#how">How we work</a></li>
           <li><a href="#help">Get involved</a></li>
-          <li><a href="#board">Our board</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <!-- TO CONFIRM: replace href with the donation page link (e.g. Zeffy, Givebutter, PayPal Giving Fund) -->
-        <a class="btn btn-gold" href="#donate">Donate</a>
+        <a class="btn btn-gold" href="#give">Donate</a>
       </nav>
     </div>
   </header>
@@ -48,25 +51,28 @@
     <section class="hero" id="top">
       <div class="wrap hero-inner">
         <div class="hero-copy">
+          <p class="hero-kicker">A Georgia nonprofit, serving at home and abroad</p>
           <h1>Opening doors through education and care</h1>
-          <p class="lede">L.E.G.A.C.Y. Cares Inc. is a Georgia nonprofit that helps students, families and orphanages with scholarships, mentorship and practical support, here at home and abroad.</p>
+          <p class="lede">We help students, families and orphanages with scholarships, mentorship and practical support, so every young person has a real chance to learn and grow.</p>
           <div class="hero-actions">
-            <a class="btn btn-gold" href="#donate">Donate</a>
-            <a class="btn btn-outline" href="#programs">See what we do</a>
+            <a class="btn btn-gold" href="#give">Donate</a>
+            <a class="text-link" href="#programs">See what we do</a>
           </div>
         </div>
-        <div class="hero-mark">
-          <img src="assets/img/icon.svg" alt="Open hands lifting a book with a heart" width="520" height="423">
+        <div class="hero-mark" aria-hidden="true">
+          <span class="ring"></span>
+          <img src="assets/img/icon-white.svg" alt="" width="420" height="342">
         </div>
       </div>
 
       <!-- The ribbon: echoes the ribbon in the logo. Curved on wide screens, straight on phones. -->
       <div class="ribbon">
-        <svg class="ribbon-curve" viewBox="0 0 1440 170" aria-hidden="true">
-          <path d="M0 40 Q 720 190 1440 40 L 1440 110 Q 720 260 0 110 Z" fill="#64773A"/>
+        <svg class="ribbon-curve" viewBox="0 0 1440 150" aria-hidden="true">
+          <path d="M0 30 Q 720 165 1440 30 L 1440 92 Q 720 227 0 92 Z" fill="#5C6E33"/>
+          <path d="M0 30 Q 720 165 1440 30" fill="none" stroke="#F4B322" stroke-width="1.5" opacity=".7"/>
         </svg>
-        <svg class="ribbon-text" viewBox="0 0 1440 170" aria-hidden="true">
-          <path id="ribbon-line" d="M80 92 Q 720 228 1360 92" fill="none"/>
+        <svg class="ribbon-text" viewBox="0 0 1440 150" aria-hidden="true">
+          <path id="ribbon-line" d="M120 78 Q 720 205 1320 78" fill="none"/>
           <text><textPath href="#ribbon-line" startOffset="50%" text-anchor="middle">Scholarships, mentorship, family support and care for orphanages</textPath></text>
         </svg>
         <p class="ribbon-flat">Scholarships, mentorship, family support and care for orphanages</p>
@@ -74,16 +80,21 @@
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="wrap narrow">
-        <h2 id="about-title">Who we are</h2>
-        <p>We believe a good education and a caring community can change the course of a young life. L.E.G.A.C.Y. Cares was founded in Hiram, Georgia, to put that belief into practice: helping students pay for school, connecting young people with mentors, standing with families in hard seasons, and getting orphanages and schools the supplies they need.</p>
-        <p>We are a nonprofit corporation governed by a volunteer board of directors. Every program we run is chosen to serve our charitable and educational mission.</p>
+      <div class="wrap about-inner">
+        <h2 id="about-title" class="statement">We believe a good education and a caring community can change the course of a young life.</h2>
+        <div class="about-body">
+          <p>L.E.G.A.C.Y. Cares Inc. was founded in Hiram, Georgia, to put that belief into practice: helping students pay for school, connecting young people with mentors, standing with families in hard seasons, and getting orphanages and schools the supplies they need.</p>
+          <p>We are a nonprofit corporation governed by a volunteer board of directors. Every program we run serves our charitable and educational mission.</p>
+        </div>
       </div>
     </section>
 
     <section class="programs" id="programs" aria-labelledby="programs-title">
       <div class="wrap">
-        <h2 id="programs-title">What we do</h2>
+        <div class="section-head">
+          <h2 id="programs-title">What we do</h2>
+          <p>Four areas of work, all aimed at the same thing: young people who can learn, grow and give back.</p>
+        </div>
         <ul class="program-list">
           <li>
             <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18 24 9l18 9-18 9Z"/><path d="M13 22v10c3 3 7 4.5 11 4.5S32 35 35 32V22"/><path d="M42 18v11"/></svg>
@@ -110,40 +121,62 @@
       </div>
     </section>
 
-    <section class="help" id="help" aria-labelledby="help-title">
-      <div class="wrap help-inner">
-        <div class="donate" id="donate">
-          <h2 id="help-title">Get involved</h2>
-          <h3>Give</h3>
-          <p>Your gift funds scholarships, mentoring and supplies for children, students and families.</p>
-          <!-- TO CONFIRM: replace href="#" with the online donation link -->
-          <a class="btn btn-gold" href="#">Donate online</a>
-          <p class="small">Prefer to mail a check? Make it payable to L.E.G.A.C.Y. Cares Inc. and send it to our mailing address below.</p>
-          <p class="small"><span class="todo">TO CONFIRM: add "L.E.G.A.C.Y. Cares Inc. is a 501(c)(3) organization; gifts are tax-deductible to the extent allowed by law" only after the IRS determination letter arrives.</span></p>
-        </div>
-        <ul class="ways">
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How we work</h2>
+        <ul class="pledges">
           <li>
-            <h3>Volunteer</h3>
-            <p>Mentor a student, help at events or share your professional skills.</p>
-            <a href="#contact">Tell us how you’d like to help</a>
+            <h3>Fair, open selection</h3>
+            <p>Scholarships and aid go to recipients chosen with clear, fair criteria, never as a favor to anyone connected to us.</p>
           </li>
           <li>
-            <h3>Apply for a scholarship</h3>
-            <p>Scholarship and student aid applications open <span class="todo">TO CONFIRM: dates</span>. Email us to be notified when they do.</p>
-            <a href="#contact">Ask to be notified</a>
+            <h3>Every gift serves the mission</h3>
+            <p>Our Articles of Incorporation require that our funds be used only for charitable and educational purposes, never for anyone’s private benefit.</p>
           </li>
           <li>
-            <h3>Partner with us</h3>
-            <p>Do you run an orphanage, school or community program? Tell us about your work and what you need most.</p>
-            <a href="#contact">Start a conversation</a>
+            <h3>Independent board</h3>
+            <p>A volunteer board of directors governs L.E.G.A.C.Y. Cares and oversees how every dollar is used.</p>
           </li>
         </ul>
       </div>
     </section>
 
+    <section class="help" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get involved</h2>
+        <div class="help-inner">
+          <div class="give" id="give">
+            <h3>Give</h3>
+            <p>Your gift funds scholarships, mentoring and supplies for children, students and families.</p>
+            <!-- TO CONFIRM: replace href="#" with the online donation link -->
+            <a class="btn btn-gold" href="#">Donate online</a>
+            <p class="small">Prefer to mail a check? Make it payable to L.E.G.A.C.Y. Cares Inc. and send it to our mailing address below.</p>
+            <p class="small"><span class="todo">TO CONFIRM: add "L.E.G.A.C.Y. Cares Inc. is a 501(c)(3) organization; gifts are tax-deductible to the extent allowed by law" only after the IRS determination letter arrives.</span></p>
+          </div>
+          <ul class="ways">
+            <li>
+              <h3>Volunteer</h3>
+              <p>Mentor a student, help at events or share your professional skills.</p>
+              <a href="#contact">Tell us how you’d like to help</a>
+            </li>
+            <li>
+              <h3>Apply for a scholarship</h3>
+              <p>Scholarship and student aid applications open <span class="todo">TO CONFIRM: dates</span>. Email us to be notified when they do.</p>
+              <a href="#contact">Ask to be notified</a>
+            </li>
+            <li>
+              <h3>Partner with us</h3>
+              <p>Do you run an orphanage, school or community program? Tell us about your work and what you need most.</p>
+              <a href="#contact">Start a conversation</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="board" id="board" aria-labelledby="board-title">
       <div class="wrap">
-        <h2 id="board-title">Our board of directors</h2>
+        <h2 id="board-title">Board of directors</h2>
         <ul class="board-list">
           <li><span class="name">Angela Marshall</span><span class="role">Treasurer</span></li>
           <li><span class="name">Cindreka D. Marshall</span><span class="role">Director</span></li>
@@ -154,13 +187,13 @@
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact-inner">
+      <div class="wrap">
         <h2 id="contact-title">Contact us</h2>
         <dl class="contact-list">
           <div>
             <dt>Email</dt>
             <!-- TO CONFIRM: replace both the href and the text with the real address -->
-            <dd><a href="mailto:info@example.org"><span class="todo">info@[TO CONFIRM].org</span></a></dd>
+            <dd><a href="mailto:info@legacycaresinc.com"><span class="todo">info@legacycaresinc.com (TO CONFIRM)</span></a></dd>
           </div>
           <div>
             <dt>Phone</dt>
@@ -178,10 +211,10 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <img src="assets/img/logo-white.svg" alt="L.E.G.A.C.Y. Cares" width="170" height="144">
+      <img src="assets/img/logo-white.svg" alt="L.E.G.A.C.Y. Cares" width="150" height="127">
       <div class="footer-text">
         <p>L.E.G.A.C.Y. Cares Inc. is a Georgia nonprofit corporation.</p>
-        <p>&copy; <span id="year">2026</span> L.E.G.A.C.Y. Cares Inc. <a href="privacy.html">Privacy</a></p>
+        <p>&copy; <span id="year">2026</span> L.E.G.A.C.Y. Cares Inc. &nbsp; <a href="privacy.html">Privacy</a></p>
       </div>
     </div>
   </footer>
